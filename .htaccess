@@ -1,0 +1,6 @@
+Options -Indexes
+
+# Blokir file sensitif
+<FilesMatch "(^\.|composer\.(json|lock)$|credentials\.json$)">
+    Require all denied
+</FilesMatch>
